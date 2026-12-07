@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "checked": 22,
  "scanned": 4737,
- "inIndia": 361,
+ "inIndia": 362,
  "jobs": [
   {
    "title": "Content - Intern",
@@ -19,6 +19,14 @@
    "posted": "2026-10-28",
    "company": "HackerRank",
    "site": ""
+  },
+  {
+   "title": "Software Engineer, New Grad",
+   "place": "Bangalore",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130876",
+   "posted": "2026-10-28",
+   "company": "Stripe",
+   "site": "stripe.com"
   },
   {
    "title": "Software Development Engineer Intern",
