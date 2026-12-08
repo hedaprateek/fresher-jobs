@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "checked": 22,
- "scanned": 4737,
- "inIndia": 362,
+ "scanned": 4717,
+ "inIndia": 354,
  "jobs": [
   {
    "title": "Content - Intern",
@@ -27,14 +27,6 @@
    "posted": "2026-10-28",
    "company": "Stripe",
    "site": "stripe.com"
-  },
-  {
-   "title": "Software Development Engineer Intern",
-   "place": "Onsite in Bangalore",
-   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-   "posted": "2026-10-01",
-   "company": "HackerRank",
-   "site": ""
   }
  ]
 }
