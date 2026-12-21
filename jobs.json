@@ -1,16 +1,7 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "checked": 22,
- "scanned": 4657,
- "inIndia": 337,
- "jobs": [
-  {
-   "title": "Software Engineer, New Grad",
-   "place": "Bangalore",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130876",
-   "posted": "2026-10-28",
-   "company": "Stripe",
-   "site": "stripe.com"
-  }
- ]
+ "scanned": 4650,
+ "inIndia": 335,
+ "jobs": []
 }
