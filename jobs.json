@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "checked": 22,
- "scanned": 4550,
+ "scanned": 4526,
  "inIndia": 324,
- "jobs": []
+ "jobs": [
+  {
+   "title": "Customer Experience Intern",
+   "place": "Bengaluru, India",
+   "url": "https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e/application",
+   "posted": "2026-12-28",
+   "company": "Sarvam AI",
+   "site": ""
+  }
+ ]
 }
